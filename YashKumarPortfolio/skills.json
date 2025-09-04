@@ -1,0 +1,130 @@
+[
+     {
+        "name": "C#",
+        "icon": "https://img.icons8.com/?size=100&id=Fycm8TUhWmFU&format=png&color=000000"
+    },
+    {
+        "name": "DotNet Framework Core",
+        "icon": "https://img.icons8.com/?size=100&id=1BC75jFEBED6&format=png&color=000000"
+    }, 
+    {
+        "name": "C Programming",
+        "icon": "https://img.icons8.com/?size=100&id=shQTXiDQiQVR&format=png&color=000000"
+    },
+    {
+        "name": "C++",
+        "icon": "https://img.icons8.com/color/48/000000/c-plus-plus-logo.png"
+    },
+    {
+        "name": "Core Java",
+        "icon": "https://img.icons8.com/?size=100&id=lTKW3iI3wIT0&format=png&color=000000"
+    },
+    {
+        "name": "ReactJS",
+        "icon": "https://img.icons8.com/external-tal-revivo-color-tal-revivo/48/000000/external-react-a-javascript-library-for-building-user-interfaces-logo-color-tal-revivo.png"
+    },
+    {
+        "name": "ExpressJS",
+        "icon": "https://img.icons8.com/fluency/48/000000/node-js.png"
+    },
+    {
+        "name": "NodeJS",
+        "icon": "https://img.icons8.com/color/48/000000/nodejs.png"
+    },
+    {
+        "name": "Redux",
+        "icon": "https://img.icons8.com/color/48/000000/redux.png"
+    },
+    {
+         "name": "Data Stracture And Algorithm",
+        "icon": "https://img.icons8.com/?size=100&id=JHNvegaTfHjR&format=png&color=000000"
+    },
+    {
+        "name": "SpringBoot",
+        "icon": "https://img.icons8.com/?size=100&id=90519&format=png&color=000000"
+    },
+   
+    
+    {
+        "name": "TailwindCSS",
+        "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Tailwind_CSS_Logo.svg/48px-Tailwind_CSS_Logo.png"
+    },
+    {
+        "name": "Bootstrap",
+        "icon": "https://img.icons8.com/color/48/000000/bootstrap.png"
+    },
+    
+    {
+        "name": "HTML5",
+        "icon": "https://img.icons8.com/color/48/000000/html-5--v1.png"
+    },
+    {
+        "name": "CSS3",
+        "icon": "https://img.icons8.com/color/48/000000/css3.png"
+    },
+    {
+        "name": "JavaScript",
+        "icon": "https://img.icons8.com/color/48/000000/javascript--v1.png"
+    },
+    {
+        "name": "Java",
+        "icon": "https://img.icons8.com/color/48/000000/java-coffee-cup-logo--v1.png"
+    },
+    {
+        "name": "Docker",
+        "icon": "https://img.icons8.com/?size=100&id=zFAYIdFZlGxP&format=png&color=000000"
+    },
+    {
+        "name": "SDLC",
+        "icon": "https://img.icons8.com/?size=100&id=ope1Y0RfqPDO&format=png&color=000000"
+    },
+    {
+        "name": "Operating System",
+        "icon": "https://img.icons8.com/?size=100&id=rMfPYorkRRzL&format=png&color=000000"
+    },
+   
+    {
+        "name": "MongoDB",
+        "icon": "https://img.icons8.com/color/48/000000/mongodb.png"
+    },
+    {
+        "name": "MySQL",
+        "icon": "https://img.icons8.com/color/48/000000/mysql-logo.png"
+    },
+    {
+        "name": "Hibernate",
+        "icon": "https://img.icons8.com/?size=100&id=63685&format=png&color=000000"
+    },
+    {
+        "name": "Java Server Page",
+        "icon": "https://img.icons8.com/?size=100&id=S6pZTTQeE32p&format=png&color=000000"
+    },
+    {
+        "name": "Intelli Idea",
+        "icon": "https://img.icons8.com/?size=100&id=w1Gq29w4RQWL&format=png&color=000000"
+    },
+    {
+        "name": "Visual Stdio",
+        "icon": "https://img.icons8.com/?size=100&id=ezj3zaVtImPg&format=png&color=000000"
+    },
+    {
+        "name": "Canva",
+        "icon": "https://img.icons8.com/?size=100&id=iWw83PVcBpLw&format=png&color=000000"
+    },
+    {
+        "name": "Networking",
+        "icon": "https://img.icons8.com/?size=100&id=121695&format=png&color=000000"
+    },
+    {
+        "name": "Linux",
+        "icon": "https://img.icons8.com/?size=100&id=m6O2bFdG70gw&format=png&color=000000"
+    },
+    {
+        "name": "GitHub",
+        "icon": "https://img.icons8.com/glyph-neue/48/ffffff/github.png"
+    },
+    {
+        "name": "WordPress",
+        "icon": "https://img.icons8.com/color/48/000000/wordpress.png"
+    }    
+]
